@@ -1,0 +1,3 @@
+/home/simon/Documents/coding/cpp/atom/build/CMakeFiles/atom.dir
+/home/simon/Documents/coding/cpp/atom/build/CMakeFiles/edit_cache.dir
+/home/simon/Documents/coding/cpp/atom/build/CMakeFiles/rebuild_cache.dir
